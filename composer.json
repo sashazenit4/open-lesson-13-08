@@ -2,7 +2,7 @@
     "name": "aholin/b24-project",
     "autoload": {
         "psr-4": {
-            "Aholin\\Www\\": "local/php_interface/src/"
+            "": "local/php_interface/src/"
         }
     },
     "authors": [
